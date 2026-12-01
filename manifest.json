@@ -1,0 +1,43 @@
+{
+  "name": "Jumper",
+  "id": "figma-jumper-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "permissions": ["currentuser"],
+  "networkAccess": { "allowedDomains": ["none"] },
+  "menu": [
+    {
+      "name": "Go to View",
+      "menu": [
+        { "name": "Go to View 1", "command": "go-1" },
+        { "name": "Go to View 2", "command": "go-2" },
+        { "name": "Go to View 3", "command": "go-3" },
+        { "name": "Go to View 4", "command": "go-4" },
+        { "name": "Go to View 5", "command": "go-5" },
+        { "name": "Go to View 6", "command": "go-6" },
+        { "name": "Go to View 7", "command": "go-7" },
+        { "name": "Go to View 8", "command": "go-8" },
+        { "name": "Go to View 9", "command": "go-9" }
+      ]
+    },
+    {
+      "name": "Save View",
+      "menu": [
+        { "name": "Save View 1", "command": "save-1" },
+        { "name": "Save View 2", "command": "save-2" },
+        { "name": "Save View 3", "command": "save-3" },
+        { "name": "Save View 4", "command": "save-4" },
+        { "name": "Save View 5", "command": "save-5" },
+        { "name": "Save View 6", "command": "save-6" },
+        { "name": "Save View 7", "command": "save-7" },
+        { "name": "Save View 8", "command": "save-8" },
+        { "name": "Save View 9", "command": "save-9" }
+      ]
+    },
+    { "separator": true },
+    { "name": "Jump Back", "command": "back" },
+    { "name": "List Saved Views", "command": "list" }
+  ]
+}
